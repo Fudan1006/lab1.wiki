@@ -1,6 +1,7 @@
 # **Lab1 Document**
 
 ## 1. Refactoring
+![UML](https://github.com/Fudan1006/lab1/blob/master/StarBuzzUML.jpg?raw=true)
 **(1)Duplicated code**
 * a. In Main:    
 After adding the new input format, the code for calculating total price and print description became duplicated. So we extracted this part out of the main method to make it a new method. At the same time, we solved the problem of long main method.

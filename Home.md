@@ -12,7 +12,7 @@ All the subclass of 'Beverage' need the same method 'getDecription', even the fu
 * a. In main:   
 There were too many branches when the code tried to get description of the beverage. So we added 'description' property and 'getDescription' function in the 'Beverage' class.
 
-**(3)Pattern smell**
+**(3)Design smell**
 * a. Missing abstract    
 The base class 'Beverage' is supposed to be abstract to enable clearer implement of 'cost' method in subclass.
 * b. Error in printing description
